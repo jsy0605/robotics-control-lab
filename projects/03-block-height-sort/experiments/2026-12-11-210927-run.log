@@ -1,0 +1,62 @@
+21:09:27 [INFO] [TIME] Start: 2026-12-11 21:09:27
+21:09:27 [INFO] [INIT] importing DSR_ROBOT2
+21:09:27 [INFO] [INIT] set_singularity_handling
+21:09:27 [INFO] [INIT] set_velj/accj/velx/accx
+21:09:27 [INFO] [INIT] set_robot_mode(MANUAL)
+21:09:27 [INFO] [INIT] set_tcp / set_tool
+21:09:28 [INFO] [INIT] set_robot_mode(AUTONOMOUS)
+21:09:28 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+21:09:28 [INFO] [INIT] read pose / lift to SAFE_Z
+21:09:28 [INFO] [TIME] ready: +1.3s
+21:09:28 [INFO] [TIME] measure_start: +1.3s
+21:09:36 [INFO] Result: Contact detected | peak F: 4.28 | contact dF: 3.01 | contact Z: 82.83
+21:09:38 [INFO] Cell 1 height: 29.30 (9.7s)
+21:09:46 [INFO] Result: Contact detected | peak F: 9.03 | contact dF: 7.20 | contact Z: 72.55
+21:09:48 [INFO] Cell 2 height: 19.60 (10.2s)
+21:09:56 [INFO] Result: Contact detected | peak F: 6.46 | contact dF: 5.33 | contact Z: 72.57
+21:09:58 [INFO] Cell 3 height: 20.21 (10.1s)
+21:10:06 [INFO] Result: Contact detected | peak F: 4.78 | contact dF: 3.57 | contact Z: 72.92
+21:10:08 [INFO] Cell 4 height: 19.41 (10.1s)
+21:10:13 [INFO] Result: Contact detected | peak F: 4.89 | contact dF: 3.75 | contact Z: 92.85
+21:10:14 [INFO] Cell 5 height: 39.64 (5.9s)
+21:10:20 [INFO] Result: Contact detected | peak F: 5.22 | contact dF: 3.85 | contact Z: 82.87
+21:10:22 [INFO] Cell 6 height: 29.97 (7.9s)
+21:10:29 [INFO] Result: Contact detected | peak F: 4.39 | contact dF: 3.04 | contact Z: 83.15
+21:10:30 [INFO] Cell 7 height: 29.66 (8.1s)
+21:10:35 [INFO] Result: Contact detected | peak F: 8.88 | contact dF: 7.72 | contact Z: 92.96
+21:10:36 [INFO] Cell 8 height: 39.50 (5.8s)
+21:10:41 [INFO] Result: Contact detected | peak F: 8.65 | contact dF: 7.53 | contact Z: 93.04
+21:10:42 [INFO] Cell 9 height: 39.60 (5.9s)
+21:10:42 [INFO] [TIME] measure_done: +75.0s
+21:10:42 [INFO] Height: [29.3, 19.6, 20.21, 19.41, 39.64, 29.97, 29.66, 39.5, 39.6]
+21:10:42 [INFO] Order: [4, 2, 3, 1, 7, 6, 8, 9, 5]
+21:10:42 [INFO] Carry height: 120.0 (highest block top 93.2)
+21:10:42 [INFO] [TIME] transfer_start: +75.0s
+21:10:42 [INFO] Move cell 4 to 1
+21:10:52 [INFO] Block 1/9 placed (10.0s)
+21:10:52 [INFO] Move cell 2 to 2
+21:11:02 [INFO] Block 2/9 placed (9.8s)
+21:11:02 [INFO] Move cell 3 to 3
+21:11:12 [INFO] Block 3/9 placed (9.8s)
+21:11:12 [INFO] Move cell 1 to 4
+21:11:23 [INFO] Block 4/9 placed (10.9s)
+21:11:23 [INFO] Move cell 7 to 5
+21:11:34 [INFO] Block 5/9 placed (10.6s)
+21:11:34 [INFO] Move cell 6 to 6
+21:11:43 [INFO] Block 6/9 placed (9.8s)
+21:11:43 [INFO] Move cell 8 to 7
+21:11:54 [INFO] Block 7/9 placed (10.2s)
+21:11:54 [INFO] Move cell 9 to 8
+21:12:03 [INFO] Block 8/9 placed (9.1s)
+21:12:03 [INFO] Move cell 5 to 9
+21:12:13 [INFO] Block 9/9 placed (10.6s)
+21:12:13 [INFO] [TIME] transfer_done: +166.3s
+21:12:13 [INFO] Sorting Complete
+21:12:13 [INFO] [TIME] ===== Timing summary (complete) =====
+21:12:13 [INFO] [TIME] Init (start -> ready):        1.3s
+21:12:13 [INFO] [TIME] Measure (9 cells):            73.7s
+21:12:13 [INFO] [TIME] Transfer (pick & place):      91.3s
+21:12:13 [INFO] [TIME] Cycle (1st probe -> last place): 165.0s
+21:12:13 [INFO] [TIME] Total (start -> exit):        166.3s
+21:12:13 [INFO] [TIME] Per-cell measure: 9.7, 10.2, 10.1, 10.1, 5.9, 7.9, 8.1, 5.8, 5.9 (avg 8.2s)
+21:12:13 [INFO] [TIME] Per-block transfer: 10.0, 9.8, 9.8, 10.9, 10.6, 9.8, 10.2, 9.1, 10.6 (avg 10.1s)

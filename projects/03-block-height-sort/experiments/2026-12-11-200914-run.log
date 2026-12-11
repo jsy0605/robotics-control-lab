@@ -1,0 +1,35 @@
+20:09:14 [INFO] [TIME] Start: 2026-12-11 20:09:14
+20:09:15 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+20:09:16 [INFO] [TIME] ready: +2.5s
+20:09:16 [INFO] [TIME] measure_start: +2.5s
+20:09:24 [INFO] Result: Contact detected | peak F: 5.79 | contact dF: 4.23 | contact Z: 92.86
+20:09:27 [INFO] Cell 1 height: 39.33 (11.6s)
+20:09:42 [INFO] Result: Contact detected | peak F: 4.91 | contact dF: 3.40 | contact Z: 72.91
+20:09:46 [INFO] Cell 2 height: 19.96 (18.4s)
+20:09:53 [INFO] Result: Contact detected | peak F: 4.65 | contact dF: 3.37 | contact Z: 92.86
+20:09:56 [INFO] Cell 3 height: 40.50 (10.4s)
+20:10:07 [INFO] Result: Contact detected | peak F: 6.12 | contact dF: 4.53 | contact Z: 83.02
+20:10:11 [INFO] Cell 4 height: 29.51 (14.5s)
+20:10:21 [INFO] Result: Contact detected | peak F: 4.73 | contact dF: 3.35 | contact Z: 83.09
+20:10:25 [INFO] Cell 5 height: 29.89 (14.0s)
+20:10:35 [INFO] Result: Contact detected | peak F: 4.06 | contact dF: 2.71 | contact Z: 83.17
+20:10:38 [INFO] Cell 6 height: 30.27 (13.7s)
+20:10:52 [INFO] Result: Contact detected | peak F: 4.40 | contact dF: 2.80 | contact Z: 73.39
+20:10:56 [INFO] Cell 7 height: 19.90 (17.7s)
+20:11:03 [INFO] Result: Contact detected | peak F: 5.83 | contact dF: 4.13 | contact Z: 93.27
+20:11:06 [INFO] Cell 8 height: 39.80 (10.2s)
+20:11:20 [INFO] Result: Contact detected | peak F: 5.29 | contact dF: 3.83 | contact Z: 73.40
+20:11:24 [INFO] Cell 9 height: 19.96 (17.7s)
+20:11:24 [INFO] [TIME] measure_done: +130.7s
+20:11:24 [INFO] Height: [39.33, 19.96, 40.5, 29.51, 29.89, 30.27, 19.9, 39.8, 19.96]
+20:11:24 [INFO] Order: [7, 2, 9, 4, 5, 6, 1, 8, 3]
+20:11:24 [INFO] [TIME] transfer_start: +130.7s
+20:11:24 [INFO] Move cell 7 to 1
+20:11:47 [ERROR] Robot Error: movel failed (ret=-1); check the pendant
+20:11:47 [INFO] [TIME] ===== Timing summary (error: movel failed (ret=-1); check the pendant) =====
+20:11:47 [INFO] [TIME] Init (start -> ready):        2.5s
+20:11:47 [INFO] [TIME] Measure (9 cells):            128.2s
+20:11:47 [INFO] [TIME] Transfer (pick & place):      -
+20:11:47 [INFO] [TIME] Cycle (1st probe -> last place): -
+20:11:47 [INFO] [TIME] Total (start -> exit):        153.1s
+20:11:47 [INFO] [TIME] Per-cell measure: 11.6, 18.4, 10.4, 14.5, 14.0, 13.7, 17.7, 10.2, 17.7 (avg 14.2s)

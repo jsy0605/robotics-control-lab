@@ -1,0 +1,31 @@
+21:16:54 [INFO] [TIME] Start: 2026-12-11 21:16:54
+21:16:54 [INFO] [INIT] importing DSR_ROBOT2
+21:16:54 [INFO] [INIT] set_singularity_handling
+21:16:54 [INFO] [INIT] set_velj/accj/velx/accx
+21:16:54 [INFO] [INIT] set_robot_mode(MANUAL)
+21:16:54 [INFO] [INIT] set_tcp / set_tool
+21:16:54 [INFO] [INIT] set_robot_mode(AUTONOMOUS)
+21:16:54 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+21:16:54 [INFO] [INIT] read pose / lift to SAFE_Z
+21:16:56 [INFO] [TIME] ready: +2.7s
+21:16:56 [INFO] Reset mode: shuffle (seed=486493; BLOCK_RESET_SEED=486493 repeats it)
+21:16:56 [INFO] Carry height: 120.0 (highest block top 93.2)
+21:16:56 [INFO] [TIME] transfer_start: +2.7s
+21:16:57 [INFO] Return place cell 1 (h=19.4) to pick cell 3
+21:17:07 [INFO] Block 1/9 returned (10.0s)
+21:17:07 [INFO] Return place cell 2 (h=19.6) to pick cell 8
+21:17:18 [INFO] Block 2/9 returned (10.8s)
+21:17:18 [INFO] Return place cell 3 (h=20.2) to pick cell 9
+Current thread 0x00007ac159d90b80 (most recent call first):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 781 in _wait_for_ready_callbacks
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877 in wait_for_ready_callbacks
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907 in _spin_once_impl
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 935 in _spin_once_until_future_complete
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 381 in spin_until_future_complete
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 274 in spin_until_future_complete
+  File "/home/jung/ws_cobot_pjt/ws_dsr/install/dsr_common2/lib/python3.12/site-packages/DSR_ROBOT2.py", line 1024 in get_current_posx
+  File "/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/src/block_sort.py", line 290 in cur_posx
+  File "/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/src/block_sort.py", line 221 in wrapper
+  File "/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/src/block_sort.py", line 401 in pick_and_place
+  File "/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/src/block_sort.py", line 536 in main
+  File "/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/src/block_reset.py", line 14 in <module>

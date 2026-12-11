@@ -1,0 +1,56 @@
+20:45:37 [INFO] [TIME] Start: 2026-12-11 20:45:37
+20:45:37 [INFO] [INIT] importing DSR_ROBOT2
+20:45:38 [INFO] [INIT] set_singularity_handling
+20:45:38 [INFO] [INIT] set_velj/accj/velx/accx
+20:45:38 [INFO] [INIT] set_robot_mode(MANUAL)
+20:45:38 [INFO] [INIT] set_tcp / set_tool
+20:45:38 [INFO] [INIT] set_robot_mode(AUTONOMOUS)
+20:45:38 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+20:45:38 [INFO] [INIT] read pose / lift to SAFE_Z
+20:45:41 [INFO] [TIME] ready: +3.9s
+20:45:41 [INFO] [TIME] measure_start: +3.9s
+20:45:46 [INFO] Result: Contact detected | peak F: 6.72 | contact dF: 4.99 | contact Z: 92.67
+20:45:48 [INFO] Cell 1 height: 39.14 (7.1s)
+20:45:53 [INFO] Result: Contact detected | peak F: 4.50 | contact dF: 2.86 | contact Z: 92.75
+20:45:54 [INFO] Cell 2 height: 39.80 (6.1s)
+20:46:02 [INFO] Result: Contact detected | peak F: 5.56 | contact dF: 4.42 | contact Z: 72.69
+20:46:04 [INFO] Cell 3 height: 20.33 (10.0s)
+20:46:12 [INFO] Result: Contact detected | peak F: 6.47 | contact dF: 5.28 | contact Z: 72.89
+20:46:14 [INFO] Cell 4 height: 19.38 (10.2s)
+20:46:20 [INFO] Result: Contact detected | peak F: 4.52 | contact dF: 3.42 | contact Z: 82.89
+20:46:22 [INFO] Cell 5 height: 29.68 (7.8s)
+20:46:28 [INFO] Result: Contact detected | peak F: 8.12 | contact dF: 6.68 | contact Z: 82.86
+20:46:30 [INFO] Cell 6 height: 29.96 (7.9s)
+20:46:36 [INFO] Result: Contact detected | peak F: 7.35 | contact dF: 6.00 | contact Z: 83.11
+20:46:38 [INFO] Cell 7 height: 29.62 (8.2s)
+20:46:43 [INFO] Result: Contact detected | peak F: 9.44 | contact dF: 8.23 | contact Z: 92.94
+20:46:44 [INFO] Cell 8 height: 39.48 (6.0s)
+20:46:52 [INFO] Result: Contact detected | peak F: 4.63 | contact dF: 3.74 | contact Z: 73.20
+20:46:54 [INFO] Cell 9 height: 19.76 (9.5s)
+20:46:54 [INFO] [TIME] measure_done: +76.7s
+20:46:54 [INFO] Height: [39.14, 39.8, 20.33, 19.38, 29.68, 29.96, 29.62, 39.48, 19.76]
+20:46:54 [INFO] Order: [4, 9, 3, 7, 5, 6, 1, 8, 2]
+20:46:54 [INFO] Carry height: 120.0 (highest block top 93.3)
+20:46:54 [INFO] [TIME] transfer_start: +76.7s
+20:46:54 [INFO] Move cell 4 to 1
+20:47:04 [INFO] Block 1/9 placed (10.0s)
+20:47:04 [INFO] Move cell 9 to 2
+20:47:14 [INFO] Block 2/9 placed (10.2s)
+20:47:14 [INFO] Move cell 3 to 3
+20:47:24 [INFO] Block 3/9 placed (9.8s)
+20:47:24 [INFO] Move cell 7 to 4
+20:47:35 [INFO] Block 4/9 placed (11.0s)
+20:47:35 [INFO] Move cell 5 to 5
+20:47:45 [INFO] Block 5/9 placed (9.8s)
+20:47:45 [INFO] Move cell 6 to 6
+20:47:55 [INFO] Block 6/9 placed (9.8s)
+20:47:55 [INFO] Move cell 1 to 7
+20:48:04 [ERROR] Robot Error: movel failed during 'place slow down' (ret=-1, TCP Z=55.2); check the pendant
+20:48:04 [INFO] [TIME] ===== Timing summary (error: movel failed during 'place slow down' (ret=-1, TCP Z=55.2); check the pendant) =====
+20:48:04 [INFO] [TIME] Init (start -> ready):        3.9s
+20:48:04 [INFO] [TIME] Measure (9 cells):            72.8s
+20:48:04 [INFO] [TIME] Transfer (pick & place):      -
+20:48:04 [INFO] [TIME] Cycle (1st probe -> last place): -
+20:48:04 [INFO] [TIME] Total (start -> exit):        147.3s
+20:48:04 [INFO] [TIME] Per-cell measure: 7.1, 6.1, 10.0, 10.2, 7.8, 7.9, 8.2, 6.0, 9.5 (avg 8.1s)
+20:48:04 [INFO] [TIME] Per-block transfer: 10.0, 10.2, 9.8, 11.0, 9.8, 9.8 (avg 10.1s)

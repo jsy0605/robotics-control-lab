@@ -1,0 +1,17 @@
+21:07:07 [INFO] [TIME] Start: 2026-12-11 21:07:07
+21:07:07 [INFO] [INIT] importing DSR_ROBOT2
+21:07:07 [INFO] [INIT] set_singularity_handling
+21:07:07 [INFO] [INIT] set_velj/accj/velx/accx
+21:07:07 [INFO] [INIT] set_robot_mode(MANUAL)
+21:07:07 [INFO] [INIT] set_tcp / set_tool
+21:07:07 [INFO] [INIT] set_robot_mode(AUTONOMOUS)
+21:07:07 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+21:07:07 [INFO] [INIT] read pose / lift to SAFE_Z
+21:07:09 [INFO] [TIME] ready: +2.8s
+21:07:09 [INFO] Nothing to reset (/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/experiments/block_state.json lists no placed blocks)
+21:07:09 [INFO] [TIME] ===== Timing summary (nothing to reset) =====
+21:07:09 [INFO] [TIME] Init (start -> ready):        2.8s
+21:07:09 [INFO] [TIME] Measure (9 cells):            -
+21:07:09 [INFO] [TIME] Transfer (pick & place):      -
+21:07:09 [INFO] [TIME] Cycle (1st probe -> last place): -
+21:07:09 [INFO] [TIME] Total (start -> exit):        2.8s

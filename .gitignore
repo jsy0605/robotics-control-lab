@@ -23,3 +23,7 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Runtime state written by project scripts
+projects/*/experiments/block_state.json
+projects/*/experiments/block_state.json.tmp
