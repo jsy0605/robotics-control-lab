@@ -1,0 +1,15 @@
+21:41:55 [INFO] [TIME] Start: 2026-12-11 21:41:55
+21:41:55 [INFO] [INIT] importing DSR_ROBOT2
+21:41:55 [INFO] [INIT] set_singularity_handling
+21:41:55 [INFO] [INIT] set_velj/accj/velx/accx
+21:41:55 [INFO] [INIT] set_robot_mode(MANUAL)
+21:41:55 [INFO] [INIT] set_tcp / set_tool
+21:41:55 [INFO] [INIT] set_robot_mode(AUTONOMOUS)
+21:41:55 [INFO] MANUAL=0, TCP 'GripperDA_v1'=0, Tool 'Tool Weight'=0, AUTONOMOUS=0
+21:41:55 [ERROR] Robot Error: Place cells [3, 4, 5, 6, 7, 8, 9] may still hold blocks (/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/experiments/block_state.json). Run src/block_reset.py, or if you cleared them by hand: rm /home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/experiments/block_state.json
+21:41:55 [INFO] [TIME] ===== Timing summary (error: Place cells [3, 4, 5, 6, 7, 8, 9] may still hold blocks (/home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/experiments/block_state.json). Run src/block_reset.py, or if you cleared them by hand: rm /home/jung/ws_cobot_pjt/robotics-control-lab/projects/03-block-height-sort/experiments/block_state.json) =====
+21:41:55 [INFO] [TIME] Init (start -> ready):        -
+21:41:55 [INFO] [TIME] Measure (9 cells):            -
+21:41:55 [INFO] [TIME] Transfer (pick & place):      -
+21:41:55 [INFO] [TIME] Cycle (1st probe -> last place): -
+21:41:55 [INFO] [TIME] Total (start -> exit):        0.6s

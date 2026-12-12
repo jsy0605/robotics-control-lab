@@ -1,0 +1,10 @@
+21:41:41 [INFO] [TIME] Start: 2026-12-11 21:41:41
+21:41:41 [INFO] [INIT] importing DSR_ROBOT2
+21:41:41 [INFO] [INIT] set_singularity_handling
+21:41:46 [INFO] Program Stopped
+21:41:46 [INFO] [TIME] ===== Timing summary (stopped by user) =====
+21:41:46 [INFO] [TIME] Init (start -> ready):        -
+21:41:46 [INFO] [TIME] Measure (9 cells):            -
+21:41:46 [INFO] [TIME] Transfer (pick & place):      -
+21:41:46 [INFO] [TIME] Cycle (1st probe -> last place): -
+21:41:46 [INFO] [TIME] Total (start -> exit):        5.4s
